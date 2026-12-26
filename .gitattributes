@@ -1,0 +1,2 @@
+# keep .bat files byte-for-byte (they need Windows CRLF line endings); never let git convert them
+*.bat -text
