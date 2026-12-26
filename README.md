@@ -17,16 +17,13 @@ Everything you need to play on the MothMaster server: the full game pack, and on
 
 ## Already playing - install an update patch
 
-Patches are one-click `.bat` files. **Close Minecraft first**, then double-click the file. They go in order, and you only need the ones you have not installed yet:
+Patches are one-click `.bat` files for players who already have the pack. Anyone who downloads the full pack from the latest release already has everything up to the newest patch. **Close Minecraft first**, then double-click the patch. If you missed more than one, install them in order.
 
-| Patch | What it does | Needs |
-|---|---|---|
-| `MothMaster-patch-11.bat` | Removes Create and everything that depended on it (the vanilla rebuild). **Moves** the removed files into `patch-backup\11` inside the instance, so nothing is lost. Also removes the old player-animation packs. | the old pack |
-| `MothMaster-patch-12.bat` | Adds Rack It Up (drying rack, rotten flesh to monster jerky), Hands-On Delight + Diegesis API (interactive Farmer's Delight) and Leaves Be Gone + Puzzles Lib (fast leaf decay). | patch 11 |
+| Patch | What it does |
+|---|---|
+| `MothMaster-patch-12.bat` | Adds Rack It Up (drying rack, rotten flesh to monster jerky), Hands-On Delight + Diegesis API (interactive Farmer's Delight) and Leaves Be Gone + Puzzles Lib (fast leaf decay). |
 
 The patches find your instance by its name (`MothMaster`, or any name that starts with it, like `MothMaster-client`). If it cannot find it, a window opens so you can pick the instance folder yourself.
-
-**Patch 11 does not download the four mods it needs** (they are not ours to hand out; get them from their authors): [Dreams Menu](https://modrinth.com/mod/dreams-menu), [Ji AFK Cinematic](https://modrinth.com/mod/ji-afk-cinematic), [Punchy! Moves](https://modrinth.com/mod/punchymoves) and the [Fluid & Foolish](https://modrinth.com/resourcepack/fluid-foolish) resource pack. A new player who imports `MothMaster.mrpack` gets all of them automatically.
 
 ## Check your download (optional)
 
