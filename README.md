@@ -1,0 +1,42 @@
+# MothMaster - downloads
+
+Everything you need to play on the MothMaster server: the full game pack, and one-click update patches.
+
+- Minecraft **1.21.1**, NeoForge **21.1.265** (Prism Launcher)
+- Mod list with links: **[MODLIST.md](MODLIST.md)**
+- Downloads are in **[Releases](../../releases/latest)** (the big files live there, not in the code list)
+
+## New player - install the whole pack
+
+1. Install [Prism Launcher](https://prismlauncher.org) and sign in with your own Microsoft account.
+2. Download **`MothMaster.mrpack`** from the latest [Release](../../releases/latest).
+3. In Prism: **Add Instance -> Import**, pick the file (or drag it onto Prism). Prism downloads the mods by itself, so give it a few minutes. The instance should be called **MothMaster** (the patches look for that name).
+4. Before the first launch: right-click the instance -> **Settings -> Java / Memory** and set **Max memory to at least 8 GB** (10-12 GB if you have 16 GB or more). Prism's default of 4 GB is too small. Java 21 is installed by Prism automatically.
+5. Ask for the **server address**, add it under Multiplayer, and make sure you are on the whitelist.
+
+## Already playing - install an update patch
+
+Patches are one-click `.bat` files. **Close Minecraft first**, then double-click the file. They go in order, and you only need the ones you have not installed yet:
+
+| Patch | What it does | Needs |
+|---|---|---|
+| `MothMaster-patch-11.bat` | Removes Create and everything that depended on it (the vanilla rebuild). **Moves** the removed files into `patch-backup\11` inside the instance, so nothing is lost. Also removes the old player-animation packs. | the old pack |
+| `MothMaster-patch-12.bat` | Adds Rack It Up (drying rack, rotten flesh to monster jerky), Hands-On Delight + Diegesis API (interactive Farmer's Delight) and Leaves Be Gone + Puzzles Lib (fast leaf decay). | patch 11 |
+
+The patches find your instance by its name (`MothMaster`, or any name that starts with it, like `MothMaster-client`). If it cannot find it, a window opens so you can pick the instance folder yourself.
+
+**Patch 11 does not download the four mods it needs** (they are not ours to hand out; get them from their authors): [Dreams Menu](https://modrinth.com/mod/dreams-menu), [Ji AFK Cinematic](https://modrinth.com/mod/ji-afk-cinematic), [Punchy! Moves](https://modrinth.com/mod/punchymoves) and the [Fluid & Foolish](https://modrinth.com/resourcepack/fluid-foolish) resource pack. A new player who imports `MothMaster.mrpack` gets all of them automatically.
+
+## Check your download (optional)
+
+`SHA256.txt` lists the fingerprint of each file. On Windows: `certutil -hashfile MothMaster.mrpack SHA256` and compare. If it does not match, download it again.
+
+## Good to know
+
+- The shader pack (Complementary Unbound + Euphoria Patches) is heavy. If the game lags: **Options -> Video Settings -> Shaders -> off**, or lower the render distance.
+- This version has **no Create**. Do not add Create mods; the server will not accept them.
+- Every mod must match the server. If you see "mod channel missing" or a mod-mismatch message, you are missing an update patch.
+
+## Safety
+
+The patches only copy files into your MothMaster instance folder (and move old ones to `patch-backup`). They do not touch your world, your account, or anything outside the instance. Read them first if you like: a `.bat` opens in Notepad.
