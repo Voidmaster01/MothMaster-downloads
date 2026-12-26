@@ -37,3 +37,15 @@ The patches find your instance by its name (`MothMaster`, or any name that start
 ## Safety
 
 The patches only copy files into your MothMaster instance folder (and move old ones to `patch-backup`). They do not touch your world, your account, or anything outside the instance. Read them first if you like: a `.bat` opens in Notepad.
+
+## Licenses and credits
+
+The mods in patch 12 are shared under their own open licenses; their authors own them:
+
+- [Rack It Up](https://modrinth.com/mod/rack-it-up) - MIT License
+- [Hands-On Delight](https://modrinth.com/mod/handson-delight) - MIT License
+- [Diegesis](https://modrinth.com/mod/diegesis-api) - MIT License
+- [Leaves Be Gone](https://modrinth.com/mod/leaves-be-gone) - Mozilla Public License 2.0 (source: see its Modrinth page)
+- [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) - Mozilla Public License 2.0 (source: see its Modrinth page)
+
+Every other mod belongs to its author; the [wiki](../../wiki) links to each one's own page.
