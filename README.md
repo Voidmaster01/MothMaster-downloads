@@ -3,13 +3,14 @@
 Everything you need to play on the MothMaster server: the full game pack, and one-click update patches.
 
 - Minecraft **1.21.1**, NeoForge **21.1.265** (Prism Launcher)
-- Mod list with links: **[MODLIST.md](MODLIST.md)**
-- Downloads are in **[Releases](../../releases/latest)** (the big files live there, not in the code list)
+- Mod list with links (every mod is a header, plus an A-Z page): **[the Wiki](../../wiki)**
+- Downloads are always in the **[latest release](../../releases/latest)**: the full pack and the newest patch, ready to use.
+  Direct links: [MothMaster.mrpack](../../releases/latest/download/MothMaster.mrpack) (full pack) and [MothMaster-patch-12.bat](../../releases/latest/download/MothMaster-patch-12.bat) (newest patch)
 
 ## New player - install the whole pack
 
 1. Install [Prism Launcher](https://prismlauncher.org) and sign in with your own Microsoft account.
-2. Download **`MothMaster.mrpack`** from the latest [Release](../../releases/latest).
+2. Download **[`MothMaster.mrpack`](../../releases/latest/download/MothMaster.mrpack)** (always the newest full pack).
 3. In Prism: **Add Instance -> Import**, pick the file (or drag it onto Prism). Prism downloads the mods by itself, so give it a few minutes. The instance should be called **MothMaster** (the patches look for that name).
 4. Before the first launch: right-click the instance -> **Settings -> Java / Memory** and set **Max memory to at least 8 GB** (10-12 GB if you have 16 GB or more). Prism's default of 4 GB is too small. Java 21 is installed by Prism automatically.
 5. Ask for the **server address**, add it under Multiplayer, and make sure you are on the whitelist.
