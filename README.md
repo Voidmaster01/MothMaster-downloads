@@ -35,7 +35,6 @@ The patches find your instance by its name (`MothMaster`, or any name that start
 ## Good to know
 
 - The shader pack (Complementary Unbound + Euphoria Patches) is heavy. If the game lags: **Options -> Video Settings -> Shaders -> off**, or lower the render distance.
-- This version has **no Create**. Do not add Create mods; the server will not accept them.
 - Every mod must match the server. If you see "mod channel missing" or a mod-mismatch message, you are missing an update patch.
 
 ## Safety
