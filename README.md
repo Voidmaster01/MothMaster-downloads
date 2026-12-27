@@ -23,7 +23,7 @@ Patches are one-click `.bat` files for players who already have the pack. Anyone
 |---|---|
 | `MothMaster-patch-12.bat` | Adds Rack It Up (drying rack, rotten flesh to monster jerky), Hands-On Delight + Diegesis API (interactive Farmer's Delight) and Leaves Be Gone + Puzzles Lib (fast leaf decay). |
 | `MothMaster-patch-13.bat` | Adds the Origins mod (pick a species with its own powers) with its Apoli library, plus two add-ons: Extra Origins and Improved Inchling. Needs patch 12 first. |
-| `MothMaster-patch-14.bat` | Adds the Corpse mod (when you die, your items wait in a grave), with its BaguetteLib library and two helpers for Curios and Cosmetic Armor. Needs patch 13 first. |
+| `MothMaster-patch-14.bat` | Adds the Corpse mod (when you die, your items wait in a grave), with its BaguetteLib library and a Curios helper. Needs patch 13 first. |
 
 The patches find your instance by its name (`MothMaster`, or any name that starts with it, like `MothMaster-client`). If it cannot find it, a window opens so you can pick the instance folder yourself.
 
@@ -52,6 +52,6 @@ The mods in patches 12 to 14 are shared under their own open licenses; their aut
 
 - [Origins, Apoli, Extra Origins](https://modrinth.com/mod/overgrowns-origins) by Overgrown - The A/O License (modpack use is allowed with credit; [Improved Inchling](https://modrinth.com/datapack/improved-inchling-origin) is CC0)
 
-- [Corpse](https://modrinth.com/mod/corpse) by henkelmax (all rights reserved; its Modrinth page links it, and it is included here for personal use by this server's players) - [BaguetteLib](https://modrinth.com/mod/baguettelib), Corpse x Curios and Corpse x Cosmetic Armor compat - MIT License
+- [Corpse](https://modrinth.com/mod/corpse) by henkelmax (all rights reserved; its Modrinth page links it, and it is included here for personal use by this server's players) - [BaguetteLib](https://modrinth.com/mod/baguettelib) and Corpse x Curios API compat - MIT License
 
 Every other mod belongs to its author; the [wiki](../../wiki) links to each one's own page.
