@@ -5,7 +5,7 @@ Everything you need to play on the MothMaster server: the full game pack, and on
 - Minecraft **1.21.1**, NeoForge **21.1.265** (Prism Launcher)
 - Mod list with links (every mod is a header, plus an A-Z page): **[the Wiki](../../wiki)**
 - Downloads are always in the **[latest release](../../releases/latest)**: the full pack and the newest patch, ready to use.
-  Direct links: [MothMaster.mrpack](../../releases/latest/download/MothMaster.mrpack) (full pack) and [MothMaster-patch-12.bat](../../releases/latest/download/MothMaster-patch-12.bat) (newest patch)
+  Direct links: [MothMaster.mrpack](../../releases/latest/download/MothMaster.mrpack) (full pack) and [MothMaster-patch-13.bat](../../releases/latest/download/MothMaster-patch-13.bat) (newest patch)
 
 ## New player - install the whole pack
 
@@ -22,6 +22,7 @@ Patches are one-click `.bat` files for players who already have the pack. Anyone
 | Patch | What it does |
 |---|---|
 | `MothMaster-patch-12.bat` | Adds Rack It Up (drying rack, rotten flesh to monster jerky), Hands-On Delight + Diegesis API (interactive Farmer's Delight) and Leaves Be Gone + Puzzles Lib (fast leaf decay). |
+| `MothMaster-patch-13.bat` | Adds the Origins mod (pick a species with its own powers) with its Apoli library, plus two add-ons: Extra Origins and Improved Inchling. Needs patch 12 first. |
 
 The patches find your instance by its name (`MothMaster`, or any name that starts with it, like `MothMaster-client`). If it cannot find it, a window opens so you can pick the instance folder yourself.
 
@@ -40,12 +41,14 @@ The patches only copy files into your MothMaster instance folder (and move old o
 
 ## Licenses and credits
 
-The mods in patch 12 are shared under their own open licenses; their authors own them:
+The mods in patches 12 and 13 are shared under their own open licenses; their authors own them:
 
 - [Rack It Up](https://modrinth.com/mod/rack-it-up) - MIT License
 - [Hands-On Delight](https://modrinth.com/mod/handson-delight) - MIT License
 - [Diegesis](https://modrinth.com/mod/diegesis-api) - MIT License
 - [Leaves Be Gone](https://modrinth.com/mod/leaves-be-gone) - Mozilla Public License 2.0 (source: see its Modrinth page)
 - [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) - Mozilla Public License 2.0 (source: see its Modrinth page)
+
+- [Origins, Apoli, Extra Origins](https://modrinth.com/mod/overgrowns-origins) by Overgrown - The A/O License (modpack use is allowed with credit; [Improved Inchling](https://modrinth.com/datapack/improved-inchling-origin) is CC0)
 
 Every other mod belongs to its author; the [wiki](../../wiki) links to each one's own page.
