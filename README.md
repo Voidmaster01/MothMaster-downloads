@@ -17,13 +17,11 @@ Everything you need to play on the MothMaster server: the full game pack, and on
 
 ## Already playing - install an update patch
 
-Patches are one-click `.bat` files for players who already have the pack. Anyone who downloads the full pack from the latest release already has everything up to the newest patch. **Close Minecraft first**, then double-click the patch. If you missed more than one, install them in order.
+Patches are one-click `.bat` files for players who already have the pack. Anyone who downloads the full pack from the latest release already has everything up to the newest patch. **Close Minecraft first**, then double-click the patch. Older patches were retired: if your game is older than patch 13, download the full pack again instead.
 
 | Patch | What it does |
 |---|---|
-| `MothMaster-patch-12.bat` | Adds Rack It Up (drying rack, rotten flesh to monster jerky), Hands-On Delight + Diegesis API (interactive Farmer's Delight) and Leaves Be Gone + Puzzles Lib (fast leaf decay). |
-| `MothMaster-patch-13.bat` | Adds the Origins mod (pick a species with its own powers) with its Apoli library, plus two add-ons: Extra Origins and Improved Inchling. Needs patch 12 first. |
-| `MothMaster-patch-14.bat` | Adds the Corpse mod (when you die, your items wait in a grave), with its BaguetteLib library and a Curios helper. Needs patch 13 first. |
+| `MothMaster-patch-14.bat` | Adds the Corpse mod (when you die, your items wait in a grave), with its BaguetteLib library and a Curios helper. For players who already have the pack up to patch 13. |
 
 The patches find your instance by its name (`MothMaster`, or any name that starts with it, like `MothMaster-client`). If it cannot find it, a window opens so you can pick the instance folder yourself.
 
