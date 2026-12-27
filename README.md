@@ -25,6 +25,17 @@ Patches are one-click `.bat` files for players who already have the pack. Anyone
 
 The patches find your instance by its name (`MothMaster`, or any name that starts with it, like `MothMaster-client`). If it cannot find it, a window opens so you can pick the instance folder yourself.
 
+## Optional - void's settings
+
+Not needed. These are one-click `.bat` files (close Minecraft first) that copy void's own settings into your MothMaster instance. Your old files are saved in the `patch-backup` folder first, so you can put them back.
+
+| File | What it does |
+|---|---|
+| `MothMaster-optional-options.bat` | Replaces your `options.txt`: video settings, controls, sound levels and resource pack order. |
+| `MothMaster-optional-shader-settings.bat` | Replaces the shader option files and Iris settings: shaders on, Complementary Unbound + Euphoria selected, with void's shader choices. |
+
+Get them from the [latest release](../../releases/latest) (they sit next to the patch).
+
 ## Check your download (optional)
 
 `SHA256.txt` lists the fingerprint of each file. On Windows: `certutil -hashfile MothMaster.mrpack SHA256` and compare. If it does not match, download it again.
