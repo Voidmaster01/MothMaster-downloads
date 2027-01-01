@@ -2,10 +2,10 @@
 
 Everything you need to play on the MothMaster server: the full game pack, and one-click update patches.
 
-- Minecraft **1.21.1**, NeoForge **21.1.265** (Prism Launcher)
+- Minecraft **1.21.1**, NeoForge **21.1.269** (Prism Launcher)
 - Mod list with links (every mod is a header, plus an A-Z page): **[the Wiki](../../wiki)**
 - Downloads are always in the **[latest release](../../releases/latest)**: the full pack and the newest patch, ready to use.
-  Direct links: [MothMaster.mrpack](../../releases/latest/download/MothMaster.mrpack) (full pack) and [MothMaster-patch-15.bat](../../releases/latest/download/MothMaster-patch-15.bat) (newest patch)
+  Direct links: [MothMaster.mrpack](../../releases/latest/download/MothMaster.mrpack) (full pack) and [MothMaster-patch-16-part1.bat](../../releases/latest/download/MothMaster-patch-16-part1.bat) (newest patch, see below: three parts)
 
 ## New player - install the whole pack
 
@@ -17,10 +17,13 @@ Everything you need to play on the MothMaster server: the full game pack, and on
 
 ## Already playing - install an update patch
 
-Patches are one-click `.bat` files for players who already have the pack. Anyone who downloads the full pack from the latest release already has everything up to the newest patch. **Close Minecraft first**, then double-click the patch. Older patches were retired: if your game is older than patch 14, download the full pack again instead. Patch 15 is big (about 160 MB) because it updates many mods at once.
+Patches are one-click `.bat` files for players who already have the pack. Anyone who downloads the full pack from the latest release already has everything up to the newest patch. **Close Minecraft first**, then double-click the patch. Older patches were retired: if your game is older than patch 14, download the full pack again instead. Patches 15 and 16 are big because they update many mods at once. **Patch 16 comes in three files (part 1, 2 and 3): run all three, in any order, after patch 15.** Patch 16 also needs **NeoForge 21.1.269**: in Prism, right-click the instance -> Edit -> Version -> NeoForge -> Change version -> 21.1.269.
 
 | Patch | What it does |
 |---|---|
+| `MothMaster-patch-16-part1.bat` | Updates MineColonies, Structurize, Farmers Structures, Cinematic Interactions and the FTB mods (Library, Chunks, Ultimine), adds Ultimine Rewind 2.1.1, adds about 65 new mods (Biomes O' Plenty with its add-ons, many Farmer's Delight add-ons, Safepaths, Weather Glass, Better With Minecolonies, Xaero Colonies and more) and removes The Roads More Travelled. Needs patch 15 (or the full pack) first. |
+| `MothMaster-patch-16-part2.bat` | Adds the Transit Railway mod (about 150 MB). Needs patch 15 first. |
+| `MothMaster-patch-16-part3.bat` | Adds the Reactive Music mod (about 400 MB). Needs patch 15 first. |
 | `MothMaster-patch-15.bat` | Updates about 60 mods to their newest versions (Terralith, Oh The Biomes We've Gone, Sodium, JEI, Sophisticated Backpacks and more), adds two helper libraries (Lithostitched, eqlib), removes an unused compatibility jar, and updates the Complementary Unbound (r5.10.1) and BSL (10.1.10) shaders. Needs patch 14 (or the full pack) first. Terralith and Oh The Biomes We've Gone change world generation, so expect a visible seam at the edge of terrain you already explored. |
 | `MothMaster-patch-14.bat` | Adds the Corpse mod (when you die, your items wait in a grave), with its BaguetteLib library and a Curios helper. For players who already have the pack up to patch 13. |
 
