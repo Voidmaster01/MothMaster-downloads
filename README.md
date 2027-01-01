@@ -5,7 +5,7 @@ Everything you need to play on the MothMaster server: the full game pack, and on
 - Minecraft **1.21.1**, NeoForge **21.1.265** (Prism Launcher)
 - Mod list with links (every mod is a header, plus an A-Z page): **[the Wiki](../../wiki)**
 - Downloads are always in the **[latest release](../../releases/latest)**: the full pack and the newest patch, ready to use.
-  Direct links: [MothMaster.mrpack](../../releases/latest/download/MothMaster.mrpack) (full pack) and [MothMaster-patch-14.bat](../../releases/latest/download/MothMaster-patch-14.bat) (newest patch)
+  Direct links: [MothMaster.mrpack](../../releases/latest/download/MothMaster.mrpack) (full pack) and [MothMaster-patch-15.bat](../../releases/latest/download/MothMaster-patch-15.bat) (newest patch)
 
 ## New player - install the whole pack
 
@@ -17,10 +17,11 @@ Everything you need to play on the MothMaster server: the full game pack, and on
 
 ## Already playing - install an update patch
 
-Patches are one-click `.bat` files for players who already have the pack. Anyone who downloads the full pack from the latest release already has everything up to the newest patch. **Close Minecraft first**, then double-click the patch. Older patches were retired: if your game is older than patch 13, download the full pack again instead.
+Patches are one-click `.bat` files for players who already have the pack. Anyone who downloads the full pack from the latest release already has everything up to the newest patch. **Close Minecraft first**, then double-click the patch. Older patches were retired: if your game is older than patch 14, download the full pack again instead. Patch 15 is big (about 160 MB) because it updates many mods at once.
 
 | Patch | What it does |
 |---|---|
+| `MothMaster-patch-15.bat` | Updates about 60 mods to their newest versions (Terralith, Oh The Biomes We've Gone, Sodium, JEI, Sophisticated Backpacks and more), adds two helper libraries (Lithostitched, eqlib), removes an unused compatibility jar, and updates the Complementary Unbound (r5.10.1) and BSL (10.1.10) shaders. Needs patch 14 (or the full pack) first. Terralith and Oh The Biomes We've Gone change world generation, so expect a visible seam at the edge of terrain you already explored. |
 | `MothMaster-patch-14.bat` | Adds the Corpse mod (when you die, your items wait in a grave), with its BaguetteLib library and a Curios helper. For players who already have the pack up to patch 13. |
 
 The patches find your instance by its name (`MothMaster`, or any name that starts with it, like `MothMaster-client`). If it cannot find it, a window opens so you can pick the instance folder yourself.
@@ -51,7 +52,7 @@ The patches only copy files into your MothMaster instance folder (and move old o
 
 ## Licenses and credits
 
-The mods in patches 12 to 14 are shared under their own open licenses; their authors own them:
+The mods in patches 12 to 15 are shared under their own open licenses; their authors own them:
 
 - [Rack It Up](https://modrinth.com/mod/rack-it-up) - MIT License
 - [Hands-On Delight](https://modrinth.com/mod/handson-delight) - MIT License
@@ -62,5 +63,7 @@ The mods in patches 12 to 14 are shared under their own open licenses; their aut
 - [Origins, Apoli, Extra Origins](https://modrinth.com/mod/overgrowns-origins) by Overgrown - The A/O License (modpack use is allowed with credit; [Improved Inchling](https://modrinth.com/datapack/improved-inchling-origin) is CC0)
 
 - [Corpse](https://modrinth.com/mod/corpse) by henkelmax (all rights reserved; its Modrinth page links it, and it is included here for personal use by this server's players) - [BaguetteLib](https://modrinth.com/mod/baguettelib) and Corpse x Curios API compat - MIT License
+
+- [Lithostitched](https://modrinth.com/mod/lithostitched) - MIT License
 
 Every other mod belongs to its author; the [wiki](../../wiki) links to each one's own page.
