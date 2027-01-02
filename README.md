@@ -35,7 +35,7 @@ Not needed. These are one-click `.bat` files (close Minecraft first) that copy v
 
 | File | What it does |
 |---|---|
-| `MothMaster-optional-options.bat` | Replaces your `options.txt`: video settings, controls, sound levels and resource pack order. |
+| `MothMaster-optional-options.bat` | Replaces your `options.txt`: video settings, controls (updated keybind layout), sound levels and resource pack order. The full key list is in [`MothMaster-keybinds.md`](MothMaster-keybinds.md). |
 | `MothMaster-optional-shader-settings.bat` | Replaces the shader option files and Iris settings: shaders on, Complementary Unbound + Euphoria selected, with void's shader choices. |
 
 Get them from the [latest release](../../releases/latest) (they sit next to the patch).
